@@ -12,3 +12,17 @@ Welcome to my Data Analysis Projects Portfolio
 ## About Me
 I am an aspiring Data Analyst passionate about data analysis and discovering insights from data. 
 I am currently learning Python, Data Analysis, and Data Visualization.
+## 2. Superstore Sales Analysis
+
+- Description: Sales data analysis using Superstore dataset
+- Tools: Python, Pandas, Matplotlib, Seaborn
+- Analysis:
+  - Data Cleaning
+  - Data Visualization
+  - Correlation Analysis
+  - Heatmap
+  - Time Analysis
+  - Top Cities
+  - Top Customers
+
+- Project Link: (https://github.com/anas-datascience7/Superstore-Sales-Analysis)
