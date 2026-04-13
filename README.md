@@ -26,3 +26,10 @@ I am currently learning Python, Data Analysis, and Data Visualization.
   - Top Customers
 
 - Project Link: (https://github.com/anas-datascience7/Superstore-Sales-Analysis)
+
+## 3. Breast Cancer Classification using ANN
+
+- Description: Breast cancer classification using Artificial Neural Networks
+- Tools: Python, Pandas, Scikit-learn
+- Techniques: ANN, Model Comparison, Accuracy Evaluation
+- Link: (https://github.com/anas-datascience7/Breast-Cancer-ANN-Classification1)
